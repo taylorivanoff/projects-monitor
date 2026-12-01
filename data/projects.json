@@ -1,12 +1,352 @@
 [
   {
+    "name": "microsoft-todo-windows",
+    "description": "Microsoft To Do desktop app for Windows. Loads to-do.live.com in a native Tauri / WebView2 shell.",
+    "url": "https://github.com/taylorivanoff/microsoft-todo-windows",
+    "homepage": null,
+    "language": "JavaScript",
+    "stars": 0,
+    "downloads": 1,
+    "open_issues": 0,
+    "latest_tag": "v0.1.0",
+    "tags": [
+      "v0.1.0"
+    ],
+    "archived": false,
+    "fork": false,
+    "updated": "2026-12-01"
+  },
+  {
+    "name": "outlook-web-windows",
+    "description": "Outlook.com desktop app for Windows. Loads outlook.live.com in a native Tauri / WebView2 shell.",
+    "url": "https://github.com/taylorivanoff/outlook-web-windows",
+    "homepage": null,
+    "language": "JavaScript",
+    "stars": 0,
+    "downloads": 1,
+    "open_issues": 0,
+    "latest_tag": "v0.1.0",
+    "tags": [
+      "v0.1.0"
+    ],
+    "archived": false,
+    "fork": false,
+    "updated": "2026-12-01"
+  },
+  {
+    "name": "claude-windows",
+    "description": "Claude desktop app for Windows. Loads claude.ai in a native Tauri / WebView2 shell.",
+    "url": "https://github.com/taylorivanoff/claude-windows",
+    "homepage": null,
+    "language": "JavaScript",
+    "stars": 0,
+    "downloads": 1,
+    "open_issues": 0,
+    "latest_tag": "v0.1.0",
+    "tags": [
+      "v0.1.0"
+    ],
+    "archived": false,
+    "fork": false,
+    "updated": "2026-12-01"
+  },
+  {
+    "name": "chatgpt-windows",
+    "description": "ChatGPT desktop app for Windows. Loads chatgpt.com in a native Tauri / WebView2 shell.",
+    "url": "https://github.com/taylorivanoff/chatgpt-windows",
+    "homepage": null,
+    "language": "JavaScript",
+    "stars": 0,
+    "downloads": 1,
+    "open_issues": 0,
+    "latest_tag": "v0.1.0",
+    "tags": [
+      "v0.1.0"
+    ],
+    "archived": false,
+    "fork": false,
+    "updated": "2026-12-01"
+  },
+  {
+    "name": "todoist-windows",
+    "description": "Todoist desktop app for Windows. Loads app.todoist.com in a native Tauri / WebView2 shell.",
+    "url": "https://github.com/taylorivanoff/todoist-windows",
+    "homepage": null,
+    "language": "JavaScript",
+    "stars": 0,
+    "downloads": 1,
+    "open_issues": 0,
+    "latest_tag": "v0.1.0",
+    "tags": [
+      "v0.1.0"
+    ],
+    "archived": false,
+    "fork": false,
+    "updated": "2026-12-01"
+  },
+  {
+    "name": "notion-windows",
+    "description": "Notion desktop app for Windows. Loads notion.so in a native Tauri / WebView2 shell.",
+    "url": "https://github.com/taylorivanoff/notion-windows",
+    "homepage": null,
+    "language": "JavaScript",
+    "stars": 0,
+    "downloads": 1,
+    "open_issues": 0,
+    "latest_tag": "v0.1.0",
+    "tags": [
+      "v0.1.0"
+    ],
+    "archived": false,
+    "fork": false,
+    "updated": "2026-12-01"
+  },
+  {
+    "name": "telegram-windows",
+    "description": "Telegram Web desktop app for Windows. Loads web.telegram.org in a native Tauri / WebView2 shell.",
+    "url": "https://github.com/taylorivanoff/telegram-windows",
+    "homepage": null,
+    "language": "JavaScript",
+    "stars": 0,
+    "downloads": 1,
+    "open_issues": 0,
+    "latest_tag": "v0.1.0",
+    "tags": [
+      "v0.1.0"
+    ],
+    "archived": false,
+    "fork": false,
+    "updated": "2026-12-01"
+  },
+  {
+    "name": "whatsapp-windows",
+    "description": "WhatsApp desktop app for Windows. Loads web.whatsapp.com in a native Tauri / WebView2 shell.",
+    "url": "https://github.com/taylorivanoff/whatsapp-windows",
+    "homepage": null,
+    "language": "JavaScript",
+    "stars": 0,
+    "downloads": 1,
+    "open_issues": 0,
+    "latest_tag": "v0.1.0",
+    "tags": [
+      "v0.1.0"
+    ],
+    "archived": false,
+    "fork": false,
+    "updated": "2026-12-01"
+  },
+  {
+    "name": "google-contacts-windows",
+    "description": "Google Contacts desktop app for Windows. Loads contacts.google.com in a native Tauri / WebView2 shell.",
+    "url": "https://github.com/taylorivanoff/google-contacts-windows",
+    "homepage": null,
+    "language": "JavaScript",
+    "stars": 0,
+    "downloads": 1,
+    "open_issues": 0,
+    "latest_tag": "v0.1.0",
+    "tags": [
+      "v0.1.0"
+    ],
+    "archived": false,
+    "fork": false,
+    "updated": "2026-12-01"
+  },
+  {
+    "name": "youtube-music-windows",
+    "description": "YouTube Music desktop app for Windows. Loads music.youtube.com in a native Tauri / WebView2 shell.",
+    "url": "https://github.com/taylorivanoff/youtube-music-windows",
+    "homepage": null,
+    "language": "JavaScript",
+    "stars": 0,
+    "downloads": 1,
+    "open_issues": 0,
+    "latest_tag": "v0.1.0",
+    "tags": [
+      "v0.1.0"
+    ],
+    "archived": false,
+    "fork": false,
+    "updated": "2026-12-01"
+  },
+  {
+    "name": "chrome-remote-desktop-windows",
+    "description": "Chrome Remote Desktop desktop app for Windows. Loads remotedesktop.google.com in a native Tauri / WebView2 shell.",
+    "url": "https://github.com/taylorivanoff/chrome-remote-desktop-windows",
+    "homepage": null,
+    "language": "JavaScript",
+    "stars": 0,
+    "downloads": 0,
+    "open_issues": 0,
+    "latest_tag": "v0.1.0",
+    "tags": [
+      "v0.1.0"
+    ],
+    "archived": false,
+    "fork": false,
+    "updated": "2026-12-01"
+  },
+  {
+    "name": "google-translate-windows",
+    "description": "Google Translate desktop app for Windows. Loads translate.google.com in a native Tauri / WebView2 shell.",
+    "url": "https://github.com/taylorivanoff/google-translate-windows",
+    "homepage": null,
+    "language": "JavaScript",
+    "stars": 0,
+    "downloads": 0,
+    "open_issues": 0,
+    "latest_tag": "v0.1.0",
+    "tags": [
+      "v0.1.0"
+    ],
+    "archived": false,
+    "fork": false,
+    "updated": "2026-12-01"
+  },
+  {
+    "name": "google-calendar-windows",
+    "description": "Google Calendar desktop app for Windows. Loads calendar.google.com in a native Tauri / WebView2 shell.",
+    "url": "https://github.com/taylorivanoff/google-calendar-windows",
+    "homepage": null,
+    "language": "JavaScript",
+    "stars": 0,
+    "downloads": 0,
+    "open_issues": 0,
+    "latest_tag": "v0.1.0",
+    "tags": [
+      "v0.1.0"
+    ],
+    "archived": false,
+    "fork": false,
+    "updated": "2026-12-01"
+  },
+  {
+    "name": "gmail-windows",
+    "description": "Gmail desktop app for Windows. Loads mail.google.com in a native Tauri / WebView2 shell.",
+    "url": "https://github.com/taylorivanoff/gmail-windows",
+    "homepage": null,
+    "language": "JavaScript",
+    "stars": 0,
+    "downloads": 0,
+    "open_issues": 0,
+    "latest_tag": "v0.1.0",
+    "tags": [
+      "v0.1.0"
+    ],
+    "archived": false,
+    "fork": false,
+    "updated": "2026-12-01"
+  },
+  {
+    "name": "gemini-windows",
+    "description": "Gemini desktop app for Windows. Loads gemini.google.com in a native Tauri / WebView2 shell.",
+    "url": "https://github.com/taylorivanoff/gemini-windows",
+    "homepage": null,
+    "language": "JavaScript",
+    "stars": 0,
+    "downloads": 0,
+    "open_issues": 0,
+    "latest_tag": "v0.1.0",
+    "tags": [
+      "v0.1.0"
+    ],
+    "archived": false,
+    "fork": false,
+    "updated": "2026-11-30"
+  },
+  {
+    "name": "google-meet-windows",
+    "description": "Google Meet desktop app for Windows. Loads meet.google.com in a native Tauri / WebView2 shell.",
+    "url": "https://github.com/taylorivanoff/google-meet-windows",
+    "homepage": null,
+    "language": "JavaScript",
+    "stars": 0,
+    "downloads": 0,
+    "open_issues": 0,
+    "latest_tag": "v0.1.0",
+    "tags": [
+      "v0.1.0"
+    ],
+    "archived": false,
+    "fork": false,
+    "updated": "2026-11-30"
+  },
+  {
+    "name": "google-chat-windows",
+    "description": "Google Chat desktop app for Windows. Loads chat.google.com in a native Tauri / WebView2 shell.",
+    "url": "https://github.com/taylorivanoff/google-chat-windows",
+    "homepage": null,
+    "language": "JavaScript",
+    "stars": 0,
+    "downloads": 0,
+    "open_issues": 0,
+    "latest_tag": "v0.1.0",
+    "tags": [
+      "v0.1.0"
+    ],
+    "archived": false,
+    "fork": false,
+    "updated": "2026-11-30"
+  },
+  {
+    "name": "google-photos-windows",
+    "description": "Google Photos desktop app for Windows. Loads photos.google.com in a native Tauri / WebView2 shell.",
+    "url": "https://github.com/taylorivanoff/google-photos-windows",
+    "homepage": null,
+    "language": "JavaScript",
+    "stars": 0,
+    "downloads": 0,
+    "open_issues": 0,
+    "latest_tag": "v0.1.0",
+    "tags": [
+      "v0.1.0"
+    ],
+    "archived": false,
+    "fork": false,
+    "updated": "2026-11-30"
+  },
+  {
+    "name": "google-drive-windows",
+    "description": "Google Drive desktop app for Windows. Loads drive.google.com in a native Tauri / WebView2 shell.",
+    "url": "https://github.com/taylorivanoff/google-drive-windows",
+    "homepage": null,
+    "language": "JavaScript",
+    "stars": 0,
+    "downloads": 0,
+    "open_issues": 0,
+    "latest_tag": "v0.1.0",
+    "tags": [
+      "v0.1.0"
+    ],
+    "archived": false,
+    "fork": false,
+    "updated": "2026-11-30"
+  },
+  {
+    "name": "google-keep-windows",
+    "description": "Google Keep desktop app for Windows. Loads keep.google.com in a native Tauri / WebView2 shell.",
+    "url": "https://github.com/taylorivanoff/google-keep-windows",
+    "homepage": null,
+    "language": "JavaScript",
+    "stars": 0,
+    "downloads": 0,
+    "open_issues": 0,
+    "latest_tag": "v0.1.0",
+    "tags": [
+      "v0.1.0"
+    ],
+    "archived": false,
+    "fork": false,
+    "updated": "2026-11-30"
+  },
+  {
     "name": "icloud-mail-windows",
     "description": "iCloud Mail desktop app for Windows",
     "url": "https://github.com/taylorivanoff/icloud-mail-windows",
     "homepage": "",
     "language": "NSIS",
     "stars": 1,
-    "downloads": 200,
+    "downloads": 203,
     "open_issues": 0,
     "latest_tag": "v2.0.7",
     "tags": [
@@ -47,7 +387,7 @@
     "homepage": "",
     "language": "NSIS",
     "stars": 49,
-    "downloads": 2512,
+    "downloads": 2545,
     "open_issues": 0,
     "latest_tag": "v2.0.9",
     "tags": [
@@ -73,7 +413,7 @@
     "homepage": null,
     "language": "Rust",
     "stars": 0,
-    "downloads": 54,
+    "downloads": 57,
     "open_issues": 0,
     "latest_tag": "v0.1.4",
     "tags": [
@@ -94,7 +434,7 @@
     "homepage": "",
     "language": "Rust",
     "stars": 1,
-    "downloads": 113,
+    "downloads": 117,
     "open_issues": 0,
     "latest_tag": "v0.1.7",
     "tags": [
@@ -162,7 +502,7 @@
     "homepage": "https://github.com/taylorivanoff/pdf-to-txt/releases",
     "language": "JavaScript",
     "stars": 0,
-    "downloads": 51,
+    "downloads": 57,
     "open_issues": 0,
     "latest_tag": "v1.0.20",
     "tags": [
@@ -188,7 +528,7 @@
     "homepage": "",
     "language": "Rust",
     "stars": 0,
-    "downloads": 23,
+    "downloads": 24,
     "open_issues": 0,
     "latest_tag": "v0.1.7",
     "tags": [
@@ -208,7 +548,7 @@
     "homepage": null,
     "language": "NSIS",
     "stars": 0,
-    "downloads": 117,
+    "downloads": 121,
     "open_issues": 0,
     "latest_tag": "v1.0.2",
     "tags": [
@@ -253,8 +593,8 @@
     "homepage": "",
     "language": "NSIS",
     "stars": 16,
-    "downloads": 1356,
-    "open_issues": 4,
+    "downloads": 1376,
+    "open_issues": 0,
     "latest_tag": "v2.0.7",
     "tags": [
       "v2.0.7",
@@ -279,7 +619,7 @@
     "homepage": "",
     "language": "NSIS",
     "stars": 4,
-    "downloads": 453,
+    "downloads": 459,
     "open_issues": 0,
     "latest_tag": "v2.0.7",
     "tags": [
@@ -305,7 +645,7 @@
     "homepage": "",
     "language": "NSIS",
     "stars": 0,
-    "downloads": 197,
+    "downloads": 201,
     "open_issues": 0,
     "latest_tag": "v2.0.6",
     "tags": [
@@ -331,7 +671,7 @@
     "homepage": "",
     "language": "NSIS",
     "stars": 2,
-    "downloads": 176,
+    "downloads": 179,
     "open_issues": 0,
     "latest_tag": "v2.0.6",
     "tags": [
@@ -357,7 +697,7 @@
     "homepage": "",
     "language": "NSIS",
     "stars": 0,
-    "downloads": 338,
+    "downloads": 342,
     "open_issues": 0,
     "latest_tag": "v2.0.6",
     "tags": [
@@ -383,7 +723,7 @@
     "homepage": "",
     "language": "NSIS",
     "stars": 1,
-    "downloads": 283,
+    "downloads": 291,
     "open_issues": 0,
     "latest_tag": "v2.0.6",
     "tags": [
@@ -409,7 +749,7 @@
     "homepage": "",
     "language": "NSIS",
     "stars": 1,
-    "downloads": 360,
+    "downloads": 364,
     "open_issues": 0,
     "latest_tag": "v2.0.6",
     "tags": [
@@ -435,7 +775,7 @@
     "homepage": "",
     "language": "NSIS",
     "stars": 1,
-    "downloads": 169,
+    "downloads": 172,
     "open_issues": 0,
     "latest_tag": "v2.0.6",
     "tags": [
@@ -461,7 +801,7 @@
     "homepage": "",
     "language": "NSIS",
     "stars": 2,
-    "downloads": 863,
+    "downloads": 869,
     "open_issues": 0,
     "latest_tag": "v2.0.7",
     "tags": [
@@ -487,7 +827,7 @@
     "homepage": "",
     "language": "Rust",
     "stars": 0,
-    "downloads": 208,
+    "downloads": 219,
     "open_issues": 0,
     "latest_tag": "v1.1.3",
     "tags": [
@@ -513,7 +853,7 @@
     "homepage": "https://github.com/taylorivanoff/font-checker/releases",
     "language": "JavaScript",
     "stars": 0,
-    "downloads": 60,
+    "downloads": 63,
     "open_issues": 0,
     "latest_tag": "v1.0.16",
     "tags": [
@@ -556,7 +896,7 @@
     "homepage": "https://github.com/taylorivanoff/cmd-deck/releases",
     "language": "Rust",
     "stars": 2,
-    "downloads": 664,
+    "downloads": 666,
     "open_issues": 0,
     "latest_tag": "v1.0.28",
     "tags": [
@@ -582,7 +922,7 @@
     "homepage": "",
     "language": "JavaScript",
     "stars": 1,
-    "downloads": 56,
+    "downloads": 60,
     "open_issues": 0,
     "latest_tag": "v1.0.25",
     "tags": [
@@ -608,7 +948,7 @@
     "homepage": null,
     "language": "NSIS",
     "stars": 0,
-    "downloads": 117,
+    "downloads": 119,
     "open_issues": 0,
     "latest_tag": "v2.0.6",
     "tags": [
@@ -634,7 +974,7 @@
     "homepage": null,
     "language": "NSIS",
     "stars": 0,
-    "downloads": 130,
+    "downloads": 132,
     "open_issues": 0,
     "latest_tag": "v2.0.6",
     "tags": [
@@ -660,7 +1000,7 @@
     "homepage": null,
     "language": "NSIS",
     "stars": 2,
-    "downloads": 227,
+    "downloads": 230,
     "open_issues": 0,
     "latest_tag": "v2.0.6",
     "tags": [
@@ -686,7 +1026,7 @@
     "homepage": null,
     "language": "NSIS",
     "stars": 0,
-    "downloads": 104,
+    "downloads": 106,
     "open_issues": 0,
     "latest_tag": "v2.0.6",
     "tags": [

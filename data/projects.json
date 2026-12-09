@@ -6,7 +6,7 @@
     "homepage": "",
     "language": "NSIS",
     "stars": 17,
-    "downloads": 1552,
+    "downloads": 1571,
     "open_issues": 0,
     "latest_tag": "v2.0.7",
     "tags": [
@@ -32,7 +32,7 @@
     "homepage": "",
     "language": "NSIS",
     "stars": 50,
-    "downloads": 2935,
+    "downloads": 2981,
     "open_issues": 0,
     "latest_tag": "v2.0.9",
     "tags": [
@@ -415,7 +415,7 @@
     "homepage": "",
     "language": "NSIS",
     "stars": 1,
-    "downloads": 286,
+    "downloads": 293,
     "open_issues": 0,
     "latest_tag": "v2.0.7",
     "tags": [
@@ -477,7 +477,7 @@
     "homepage": "",
     "language": "Rust",
     "stars": 1,
-    "downloads": 185,
+    "downloads": 199,
     "open_issues": 0,
     "latest_tag": "v0.1.7",
     "tags": [
@@ -545,7 +545,7 @@
     "homepage": "https://github.com/taylorivanoff/pdf-to-txt/releases",
     "language": "JavaScript",
     "stars": 0,
-    "downloads": 117,
+    "downloads": 128,
     "open_issues": 0,
     "latest_tag": "v1.0.20",
     "tags": [
@@ -571,7 +571,7 @@
     "homepage": "",
     "language": "Rust",
     "stars": 0,
-    "downloads": 48,
+    "downloads": 55,
     "open_issues": 0,
     "latest_tag": "v0.1.7",
     "tags": [
@@ -591,7 +591,7 @@
     "homepage": null,
     "language": "NSIS",
     "stars": 0,
-    "downloads": 178,
+    "downloads": 186,
     "open_issues": 0,
     "latest_tag": "v1.0.2",
     "tags": [
@@ -636,7 +636,7 @@
     "homepage": "",
     "language": "NSIS",
     "stars": 4,
-    "downloads": 564,
+    "downloads": 575,
     "open_issues": 0,
     "latest_tag": "v2.0.7",
     "tags": [
@@ -662,7 +662,7 @@
     "homepage": "",
     "language": "NSIS",
     "stars": 0,
-    "downloads": 284,
+    "downloads": 294,
     "open_issues": 0,
     "latest_tag": "v2.0.6",
     "tags": [
@@ -688,7 +688,7 @@
     "homepage": "",
     "language": "NSIS",
     "stars": 2,
-    "downloads": 263,
+    "downloads": 269,
     "open_issues": 0,
     "latest_tag": "v2.0.6",
     "tags": [
@@ -714,7 +714,7 @@
     "homepage": "",
     "language": "NSIS",
     "stars": 0,
-    "downloads": 448,
+    "downloads": 456,
     "open_issues": 0,
     "latest_tag": "v2.0.6",
     "tags": [
@@ -740,7 +740,7 @@
     "homepage": "",
     "language": "NSIS",
     "stars": 1,
-    "downloads": 379,
+    "downloads": 388,
     "open_issues": 0,
     "latest_tag": "v2.0.6",
     "tags": [
@@ -766,7 +766,7 @@
     "homepage": "",
     "language": "NSIS",
     "stars": 1,
-    "downloads": 454,
+    "downloads": 463,
     "open_issues": 0,
     "latest_tag": "v2.0.6",
     "tags": [
@@ -792,7 +792,7 @@
     "homepage": "",
     "language": "NSIS",
     "stars": 1,
-    "downloads": 261,
+    "downloads": 266,
     "open_issues": 0,
     "latest_tag": "v2.0.6",
     "tags": [
@@ -818,7 +818,7 @@
     "homepage": "",
     "language": "NSIS",
     "stars": 2,
-    "downloads": 989,
+    "downloads": 1002,
     "open_issues": 0,
     "latest_tag": "v2.0.7",
     "tags": [
@@ -844,7 +844,7 @@
     "homepage": "",
     "language": "Rust",
     "stars": 0,
-    "downloads": 279,
+    "downloads": 290,
     "open_issues": 0,
     "latest_tag": "v1.1.3",
     "tags": [
@@ -870,7 +870,7 @@
     "homepage": "https://github.com/taylorivanoff/font-checker/releases",
     "language": "JavaScript",
     "stars": 0,
-    "downloads": 122,
+    "downloads": 133,
     "open_issues": 0,
     "latest_tag": "v1.0.16",
     "tags": [
@@ -913,7 +913,7 @@
     "homepage": "https://github.com/taylorivanoff/cmd-deck/releases",
     "language": "Rust",
     "stars": 2,
-    "downloads": 712,
+    "downloads": 724,
     "open_issues": 0,
     "latest_tag": "v1.0.28",
     "tags": [
@@ -939,7 +939,7 @@
     "homepage": "",
     "language": "JavaScript",
     "stars": 1,
-    "downloads": 123,
+    "downloads": 133,
     "open_issues": 0,
     "latest_tag": "v1.0.25",
     "tags": [
@@ -965,7 +965,7 @@
     "homepage": null,
     "language": "NSIS",
     "stars": 0,
-    "downloads": 185,
+    "downloads": 194,
     "open_issues": 0,
     "latest_tag": "v2.0.6",
     "tags": [
@@ -991,7 +991,7 @@
     "homepage": null,
     "language": "NSIS",
     "stars": 0,
-    "downloads": 197,
+    "downloads": 201,
     "open_issues": 0,
     "latest_tag": "v2.0.6",
     "tags": [
@@ -1017,7 +1017,7 @@
     "homepage": null,
     "language": "NSIS",
     "stars": 2,
-    "downloads": 316,
+    "downloads": 330,
     "open_issues": 0,
     "latest_tag": "v2.0.6",
     "tags": [
@@ -1043,7 +1043,7 @@
     "homepage": null,
     "language": "NSIS",
     "stars": 0,
-    "downloads": 170,
+    "downloads": 177,
     "open_issues": 0,
     "latest_tag": "v2.0.6",
     "tags": [

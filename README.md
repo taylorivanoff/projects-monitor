@@ -3,44 +3,45 @@
 A live dashboard of my public GitHub projects: stars, release downloads, open issues and the latest tag for every repository. Generated from the GitHub API and refreshed automatically every day.
 
 <!-- START MONITOR -->
-_Last synced from the GitHub API on 2026-12-22 — refreshes daily._
+_Last synced from the GitHub API on 2026-12-23 — refreshes daily._
 
 | Metric | Total |
 |:---|---:|
 | Public repositories | 58 |
 | Stars | 90 |
-| Release asset downloads | 14,145 |
+| Release asset downloads | 14,395 |
 | Open issues | 0 |
 
 ## Repositories (58)
 
 | Project | Description | Language | Stars | Downloads | Open issues | Latest tag | Updated |
 |:---|:---|:---|---:|---:|---:|:---|:---|
-| [icloud-notes-windows](https://github.com/taylorivanoff/icloud-notes-windows) | iCloud Notes desktop app for Windows | NSIS | 53 | 3,660 | 0 | v2.0.9 | 2026-12-20 |
-| [icloud-reminders-windows](https://github.com/taylorivanoff/icloud-reminders-windows) | iCloud Reminders desktop app for Windows | NSIS | 16 | 1,780 | 0 | v2.0.7 | 2026-12-11 |
-| [icloud-photos-windows](https://github.com/taylorivanoff/icloud-photos-windows) | iCloud Photos desktop app for Windows | NSIS | 5 | 669 | 0 | v2.0.7 | 2026-12-14 |
-| [cmd-deck](https://github.com/taylorivanoff/cmd-deck) | Stream Deck-style software macro pad for terminal commands | Rust | 3 | 758 | 0 | v1.0.28 | 2026-12-12 |
-| [icloud-calendar-windows](https://github.com/taylorivanoff/icloud-calendar-windows) | iCloud Calendar desktop app for Windows | NSIS | 2 | 1,154 | 0 | v2.0.7 | 2026-11-24 |
-| [icloud-keynote-windows](https://github.com/taylorivanoff/icloud-keynote-windows) | iCloud Keynote desktop app for Windows | NSIS | 2 | 493 | 0 | v2.0.6 | 2026-12-10 |
-| [apple-music-windows](https://github.com/taylorivanoff/apple-music-windows) | Apple Music desktop app for Windows | NSIS | 2 | 431 | 0 | v2.0.6 | 2026-11-24 |
-| [icloud-pages-windows](https://github.com/taylorivanoff/icloud-pages-windows) | iCloud Pages desktop app for Windows | NSIS | 2 | 344 | 0 | v2.0.6 | 2026-11-24 |
-| [icloud-files-windows](https://github.com/taylorivanoff/icloud-files-windows) | iCloud Files desktop app for Windows | NSIS | 1 | 551 | 0 | v2.0.6 | 2026-11-24 |
-| [icloud-mail-windows](https://github.com/taylorivanoff/icloud-mail-windows) | iCloud Mail desktop app for Windows | NSIS | 1 | 377 | 0 | v2.0.7 | 2026-11-26 |
-| [icloud-contacts-windows](https://github.com/taylorivanoff/icloud-contacts-windows) | iCloud Contacts desktop app for Windows | NSIS | 1 | 354 | 0 | v2.0.6 | 2026-11-24 |
-| [uninstall-many-programs](https://github.com/taylorivanoff/uninstall-many-programs) | Uninstall multiple programs at once on Windows | Rust | 1 | 278 | 0 | v0.1.7 | 2026-11-24 |
-| [cine-tray](https://github.com/taylorivanoff/cine-tray) | Windows tray app that organizes movie and TV files using TMDB | JavaScript | 1 | 202 | 0 | v1.0.25 | 2026-11-24 |
-| [icloud-findmy-windows](https://github.com/taylorivanoff/icloud-findmy-windows) | iCloud Find My desktop app for Windows | NSIS | 0 | 574 | 0 | v2.0.6 | 2026-11-24 |
-| [icloud-numbers-windows](https://github.com/taylorivanoff/icloud-numbers-windows) | iCloud Numbers desktop app for Windows | NSIS | 0 | 375 | 0 | v2.0.6 | 2026-11-24 |
-| [gh-stats](https://github.com/taylorivanoff/gh-stats) | Visualise your GitHub stars and downloads analytics locally | Rust | 0 | 370 | 0 | v1.1.3 | 2026-11-24 |
-| [font-checker](https://github.com/taylorivanoff/font-checker) | Desktop app and CLI to detect webpage fonts and convert WOFF2 to OTF | JavaScript | 0 | 316 | 0 | v1.0.16 | 2026-11-24 |
-| [apple-podcasts-windows](https://github.com/taylorivanoff/apple-podcasts-windows) | Apple Podcasts desktop app for Windows | NSIS | 0 | 278 | 0 | v2.0.6 | 2026-11-24 |
-| [instagram-windows](https://github.com/taylorivanoff/instagram-windows) | Instagram desktop app for Windows | NSIS | 0 | 268 | 0 | v1.0.2 | 2026-11-24 |
-| [apple-tv-windows](https://github.com/taylorivanoff/apple-tv-windows) | Apple TV desktop app for Windows | NSIS | 0 | 264 | 0 | v2.0.6 | 2026-11-24 |
-| [apple-invites-windows](https://github.com/taylorivanoff/apple-invites-windows) | Apple Invites desktop app for Windows | NSIS | 0 | 245 | 0 | v2.0.6 | 2026-11-24 |
-| [pdf-to-txt](https://github.com/taylorivanoff/pdf-to-txt) | Desktop app and CLI to extract text from PDF files into .txt | JavaScript | 0 | 208 | 0 | v1.0.20 | 2026-11-24 |
-| [install-many-programs](https://github.com/taylorivanoff/install-many-programs) | Install multiple programs at once on Windows. A Ninite-style bulk installer and Chocolatey GUI / winget GUI | Rust | 0 | 80 | 0 | v0.1.7 | 2026-11-24 |
+| [icloud-notes-windows](https://github.com/taylorivanoff/icloud-notes-windows) | iCloud Notes desktop app for Windows | NSIS | 53 | 3,721 | 0 | v2.0.9 | 2026-12-20 |
+| [icloud-reminders-windows](https://github.com/taylorivanoff/icloud-reminders-windows) | iCloud Reminders desktop app for Windows | NSIS | 16 | 1,793 | 0 | v2.0.7 | 2026-12-11 |
+| [icloud-photos-windows](https://github.com/taylorivanoff/icloud-photos-windows) | iCloud Photos desktop app for Windows | NSIS | 5 | 681 | 0 | v2.0.7 | 2026-12-14 |
+| [cmd-deck](https://github.com/taylorivanoff/cmd-deck) | Stream Deck-style software macro pad for terminal commands | Rust | 3 | 759 | 0 | v1.0.28 | 2026-12-12 |
+| [icloud-calendar-windows](https://github.com/taylorivanoff/icloud-calendar-windows) | iCloud Calendar desktop app for Windows | NSIS | 2 | 1,176 | 0 | v2.0.7 | 2026-11-24 |
+| [icloud-keynote-windows](https://github.com/taylorivanoff/icloud-keynote-windows) | iCloud Keynote desktop app for Windows | NSIS | 2 | 498 | 0 | v2.0.6 | 2026-12-10 |
+| [apple-music-windows](https://github.com/taylorivanoff/apple-music-windows) | Apple Music desktop app for Windows | NSIS | 2 | 440 | 0 | v2.0.6 | 2026-11-24 |
+| [icloud-pages-windows](https://github.com/taylorivanoff/icloud-pages-windows) | iCloud Pages desktop app for Windows | NSIS | 2 | 348 | 0 | v2.0.6 | 2026-11-24 |
+| [icloud-files-windows](https://github.com/taylorivanoff/icloud-files-windows) | iCloud Files desktop app for Windows | NSIS | 1 | 562 | 0 | v2.0.6 | 2026-11-24 |
+| [icloud-mail-windows](https://github.com/taylorivanoff/icloud-mail-windows) | iCloud Mail desktop app for Windows | NSIS | 1 | 388 | 0 | v2.0.7 | 2026-11-26 |
+| [icloud-contacts-windows](https://github.com/taylorivanoff/icloud-contacts-windows) | iCloud Contacts desktop app for Windows | NSIS | 1 | 364 | 0 | v2.0.6 | 2026-11-24 |
+| [uninstall-many-programs](https://github.com/taylorivanoff/uninstall-many-programs) | Uninstall multiple programs at once on Windows | Rust | 1 | 284 | 0 | v0.1.7 | 2026-11-24 |
+| [cine-tray](https://github.com/taylorivanoff/cine-tray) | Windows tray app that organizes movie and TV files using TMDB | JavaScript | 1 | 211 | 0 | v1.0.25 | 2026-11-24 |
+| [icloud-findmy-windows](https://github.com/taylorivanoff/icloud-findmy-windows) | iCloud Find My desktop app for Windows | NSIS | 0 | 586 | 0 | v2.0.6 | 2026-11-24 |
+| [icloud-numbers-windows](https://github.com/taylorivanoff/icloud-numbers-windows) | iCloud Numbers desktop app for Windows | NSIS | 0 | 384 | 0 | v2.0.6 | 2026-11-24 |
+| [gh-stats](https://github.com/taylorivanoff/gh-stats) | Visualise your GitHub stars and downloads analytics locally | Rust | 0 | 376 | 0 | v1.1.3 | 2026-11-24 |
+| [font-checker](https://github.com/taylorivanoff/font-checker) | Desktop app and CLI to detect webpage fonts and convert WOFF2 to OTF | JavaScript | 0 | 323 | 0 | v1.0.16 | 2026-11-24 |
+| [apple-podcasts-windows](https://github.com/taylorivanoff/apple-podcasts-windows) | Apple Podcasts desktop app for Windows | NSIS | 0 | 282 | 0 | v2.0.6 | 2026-11-24 |
+| [instagram-windows](https://github.com/taylorivanoff/instagram-windows) | Instagram desktop app for Windows | NSIS | 0 | 278 | 0 | v1.0.2 | 2026-11-24 |
+| [apple-tv-windows](https://github.com/taylorivanoff/apple-tv-windows) | Apple TV desktop app for Windows | NSIS | 0 | 272 | 0 | v2.0.6 | 2026-11-24 |
+| [apple-invites-windows](https://github.com/taylorivanoff/apple-invites-windows) | Apple Invites desktop app for Windows | NSIS | 0 | 251 | 0 | v2.0.6 | 2026-11-24 |
+| [pdf-to-txt](https://github.com/taylorivanoff/pdf-to-txt) | Desktop app and CLI to extract text from PDF files into .txt | JavaScript | 0 | 215 | 0 | v1.0.20 | 2026-11-24 |
+| [install-many-programs](https://github.com/taylorivanoff/install-many-programs) | Install multiple programs at once on Windows. A Ninite-style bulk installer and Chocolatey GUI / winget GUI | Rust | 0 | 84 | 0 | v0.1.7 | 2026-11-24 |
 | [window-shot](https://github.com/taylorivanoff/window-shot) | Apple-style window screenshots for Windows with transparent PNG cutouts and drop shadows, built with Tauri and Rust. | Rust | 0 | 74 | 0 | v0.1.4 | 2026-11-24 |
-| [tradingview-windows](https://github.com/taylorivanoff/tradingview-windows) | — | JavaScript | 0 | 20 | 0 | v0.1.0 | 2026-12-03 |
+| [tradingview-windows](https://github.com/taylorivanoff/tradingview-windows) | — | JavaScript | 0 | 21 | 0 | v0.1.0 | 2026-12-03 |
+| [google-drive-windows](https://github.com/taylorivanoff/google-drive-windows) | Google Drive desktop app for Windows. Loads drive.google.com in a native Tauri / WebView2 shell. | JavaScript | 0 | 3 | 0 | v0.1.0 | 2026-11-30 |
 | [gmail-windows](https://github.com/taylorivanoff/gmail-windows) | Gmail desktop app for Windows. Loads mail.google.com in a native Tauri / WebView2 shell. | JavaScript | 0 | 2 | 0 | v0.1.0 | 2026-12-01 |
 | [google-keep-windows](https://github.com/taylorivanoff/google-keep-windows) | Google Keep desktop app for Windows. Loads keep.google.com in a native Tauri / WebView2 shell. | JavaScript | 0 | 2 | 0 | v0.1.0 | 2026-11-30 |
 | [chatgpt-windows](https://github.com/taylorivanoff/chatgpt-windows) | ChatGPT desktop app for Windows. Loads chatgpt.com in a native Tauri / WebView2 shell. | JavaScript | 0 | 1 | 0 | v0.1.0 | 2026-12-01 |
@@ -50,7 +51,6 @@ _Last synced from the GitHub API on 2026-12-22 — refreshes daily._
 | [google-calendar-windows](https://github.com/taylorivanoff/google-calendar-windows) | Google Calendar desktop app for Windows. Loads calendar.google.com in a native Tauri / WebView2 shell. | JavaScript | 0 | 1 | 0 | v0.1.0 | 2026-12-01 |
 | [google-chat-windows](https://github.com/taylorivanoff/google-chat-windows) | Google Chat desktop app for Windows. Loads chat.google.com in a native Tauri / WebView2 shell. | JavaScript | 0 | 1 | 0 | v0.1.0 | 2026-11-30 |
 | [google-contacts-windows](https://github.com/taylorivanoff/google-contacts-windows) | Google Contacts desktop app for Windows. Loads contacts.google.com in a native Tauri / WebView2 shell. | JavaScript | 0 | 1 | 0 | v0.1.0 | 2026-12-01 |
-| [google-drive-windows](https://github.com/taylorivanoff/google-drive-windows) | Google Drive desktop app for Windows. Loads drive.google.com in a native Tauri / WebView2 shell. | JavaScript | 0 | 1 | 0 | v0.1.0 | 2026-11-30 |
 | [google-meet-windows](https://github.com/taylorivanoff/google-meet-windows) | Google Meet desktop app for Windows. Loads meet.google.com in a native Tauri / WebView2 shell. | JavaScript | 0 | 1 | 0 | v0.1.0 | 2026-11-30 |
 | [google-photos-windows](https://github.com/taylorivanoff/google-photos-windows) | Google Photos desktop app for Windows. Loads photos.google.com in a native Tauri / WebView2 shell. | JavaScript | 0 | 1 | 0 | v0.1.0 | 2026-11-30 |
 | [google-translate-windows](https://github.com/taylorivanoff/google-translate-windows) | Google Translate desktop app for Windows. Loads translate.google.com in a native Tauri / WebView2 shell. | JavaScript | 0 | 1 | 0 | v0.1.0 | 2026-12-01 |

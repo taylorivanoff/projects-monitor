@@ -1,12 +1,29 @@
 [
   {
+    "name": "google-meet-windows",
+    "description": "Google Meet desktop app for Windows. Loads meet.google.com in a native Tauri / WebView2 shell.",
+    "url": "https://github.com/taylorivanoff/google-meet-windows",
+    "homepage": null,
+    "language": "JavaScript",
+    "stars": 1,
+    "downloads": 1,
+    "open_issues": 0,
+    "latest_tag": "v0.1.0",
+    "tags": [
+      "v0.1.0"
+    ],
+    "archived": false,
+    "fork": false,
+    "updated": "2026-12-28"
+  },
+  {
     "name": "icloud-notes-windows",
     "description": "iCloud Notes desktop app for Windows",
     "url": "https://github.com/taylorivanoff/icloud-notes-windows",
     "homepage": "",
     "language": "NSIS",
     "stars": 55,
-    "downloads": 3882,
+    "downloads": 3965,
     "open_issues": 0,
     "latest_tag": "v2.0.10",
     "tags": [
@@ -32,7 +49,7 @@
     "homepage": "",
     "language": "NSIS",
     "stars": 5,
-    "downloads": 714,
+    "downloads": 721,
     "open_issues": 0,
     "latest_tag": "v2.0.8",
     "tags": [
@@ -58,7 +75,7 @@
     "homepage": "https://github.com/taylorivanoff/cmd-deck/releases",
     "language": "Rust",
     "stars": 3,
-    "downloads": 783,
+    "downloads": 787,
     "open_issues": 0,
     "latest_tag": "v1.0.28",
     "tags": [
@@ -84,7 +101,7 @@
     "homepage": "",
     "language": "NSIS",
     "stars": 16,
-    "downloads": 1850,
+    "downloads": 1871,
     "open_issues": 0,
     "latest_tag": "v2.0.8",
     "tags": [
@@ -110,7 +127,7 @@
     "homepage": "",
     "language": "NSIS",
     "stars": 2,
-    "downloads": 539,
+    "downloads": 546,
     "open_issues": 0,
     "latest_tag": "v2.0.7",
     "tags": [
@@ -402,23 +419,6 @@
     "updated": "2026-11-30"
   },
   {
-    "name": "google-meet-windows",
-    "description": "Google Meet desktop app for Windows. Loads meet.google.com in a native Tauri / WebView2 shell.",
-    "url": "https://github.com/taylorivanoff/google-meet-windows",
-    "homepage": null,
-    "language": "JavaScript",
-    "stars": 0,
-    "downloads": 1,
-    "open_issues": 0,
-    "latest_tag": "v0.1.0",
-    "tags": [
-      "v0.1.0"
-    ],
-    "archived": false,
-    "fork": false,
-    "updated": "2026-11-30"
-  },
-  {
     "name": "google-chat-windows",
     "description": "Google Chat desktop app for Windows. Loads chat.google.com in a native Tauri / WebView2 shell.",
     "url": "https://github.com/taylorivanoff/google-chat-windows",
@@ -493,7 +493,7 @@
     "homepage": "",
     "language": "NSIS",
     "stars": 1,
-    "downloads": 409,
+    "downloads": 415,
     "open_issues": 0,
     "latest_tag": "v2.0.8",
     "tags": [
@@ -555,7 +555,7 @@
     "homepage": "",
     "language": "Rust",
     "stars": 1,
-    "downloads": 302,
+    "downloads": 309,
     "open_issues": 0,
     "latest_tag": "v0.1.7",
     "tags": [
@@ -623,7 +623,7 @@
     "homepage": "https://github.com/taylorivanoff/pdf-to-txt/releases",
     "language": "JavaScript",
     "stars": 0,
-    "downloads": 231,
+    "downloads": 237,
     "open_issues": 0,
     "latest_tag": "v1.0.20",
     "tags": [
@@ -649,7 +649,7 @@
     "homepage": "",
     "language": "Rust",
     "stars": 0,
-    "downloads": 89,
+    "downloads": 90,
     "open_issues": 0,
     "latest_tag": "v0.1.7",
     "tags": [
@@ -669,7 +669,7 @@
     "homepage": null,
     "language": "NSIS",
     "stars": 0,
-    "downloads": 294,
+    "downloads": 298,
     "open_issues": 0,
     "latest_tag": "v1.0.2",
     "tags": [
@@ -714,7 +714,7 @@
     "homepage": "",
     "language": "NSIS",
     "stars": 0,
-    "downloads": 431,
+    "downloads": 435,
     "open_issues": 0,
     "latest_tag": "v2.0.7",
     "tags": [
@@ -740,7 +740,7 @@
     "homepage": "",
     "language": "NSIS",
     "stars": 2,
-    "downloads": 372,
+    "downloads": 378,
     "open_issues": 0,
     "latest_tag": "v2.0.7",
     "tags": [
@@ -766,7 +766,7 @@
     "homepage": "",
     "language": "NSIS",
     "stars": 0,
-    "downloads": 612,
+    "downloads": 627,
     "open_issues": 0,
     "latest_tag": "v2.0.7",
     "tags": [
@@ -792,7 +792,7 @@
     "homepage": "",
     "language": "NSIS",
     "stars": 1,
-    "downloads": 587,
+    "downloads": 591,
     "open_issues": 0,
     "latest_tag": "v2.0.7",
     "tags": [
@@ -818,7 +818,7 @@
     "homepage": "",
     "language": "NSIS",
     "stars": 1,
-    "downloads": 389,
+    "downloads": 393,
     "open_issues": 0,
     "latest_tag": "v2.0.7",
     "tags": [
@@ -844,7 +844,7 @@
     "homepage": "",
     "language": "NSIS",
     "stars": 2,
-    "downloads": 1213,
+    "downloads": 1225,
     "open_issues": 0,
     "latest_tag": "v2.0.8",
     "tags": [
@@ -870,7 +870,7 @@
     "homepage": "",
     "language": "Rust",
     "stars": 0,
-    "downloads": 394,
+    "downloads": 400,
     "open_issues": 0,
     "latest_tag": "v1.1.3",
     "tags": [
@@ -896,7 +896,7 @@
     "homepage": "https://github.com/taylorivanoff/font-checker/releases",
     "language": "JavaScript",
     "stars": 0,
-    "downloads": 340,
+    "downloads": 344,
     "open_issues": 0,
     "latest_tag": "v1.0.16",
     "tags": [
@@ -939,7 +939,7 @@
     "homepage": "",
     "language": "JavaScript",
     "stars": 1,
-    "downloads": 226,
+    "downloads": 231,
     "open_issues": 0,
     "latest_tag": "v1.0.25",
     "tags": [
@@ -965,7 +965,7 @@
     "homepage": null,
     "language": "NSIS",
     "stars": 0,
-    "downloads": 289,
+    "downloads": 295,
     "open_issues": 0,
     "latest_tag": "v2.0.7",
     "tags": [
@@ -991,7 +991,7 @@
     "homepage": null,
     "language": "NSIS",
     "stars": 0,
-    "downloads": 302,
+    "downloads": 307,
     "open_issues": 0,
     "latest_tag": "v2.0.7",
     "tags": [
@@ -1017,7 +1017,7 @@
     "homepage": null,
     "language": "NSIS",
     "stars": 2,
-    "downloads": 463,
+    "downloads": 470,
     "open_issues": 0,
     "latest_tag": "v2.0.7",
     "tags": [
@@ -1043,7 +1043,7 @@
     "homepage": null,
     "language": "NSIS",
     "stars": 0,
-    "downloads": 268,
+    "downloads": 272,
     "open_issues": 0,
     "latest_tag": "v2.0.7",
     "tags": [

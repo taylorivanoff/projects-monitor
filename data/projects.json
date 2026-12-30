@@ -1,5 +1,31 @@
 [
   {
+    "name": "icloud-notes-windows",
+    "description": "iCloud Notes desktop app for Windows",
+    "url": "https://github.com/taylorivanoff/icloud-notes-windows",
+    "homepage": "",
+    "language": "NSIS",
+    "stars": 57,
+    "downloads": 4081,
+    "open_issues": 0,
+    "latest_tag": "v2.0.10",
+    "tags": [
+      "v2.0.10",
+      "v2.0.9",
+      "v2.0.8",
+      "v2.0.7",
+      "v2.0.6",
+      "v2.0.5",
+      "v2.0.4",
+      "v2.0.3",
+      "v2.0.2",
+      "v2.0.1"
+    ],
+    "archived": false,
+    "fork": false,
+    "updated": "2026-12-30"
+  },
+  {
     "name": "google-meet-windows",
     "description": "Google Meet desktop app for Windows. Loads meet.google.com in a native Tauri / WebView2 shell.",
     "url": "https://github.com/taylorivanoff/google-meet-windows",
@@ -17,39 +43,13 @@
     "updated": "2026-12-28"
   },
   {
-    "name": "icloud-notes-windows",
-    "description": "iCloud Notes desktop app for Windows",
-    "url": "https://github.com/taylorivanoff/icloud-notes-windows",
-    "homepage": "",
-    "language": "NSIS",
-    "stars": 55,
-    "downloads": 4019,
-    "open_issues": 0,
-    "latest_tag": "v2.0.10",
-    "tags": [
-      "v2.0.10",
-      "v2.0.9",
-      "v2.0.8",
-      "v2.0.7",
-      "v2.0.6",
-      "v2.0.5",
-      "v2.0.4",
-      "v2.0.3",
-      "v2.0.2",
-      "v2.0.1"
-    ],
-    "archived": false,
-    "fork": false,
-    "updated": "2026-12-25"
-  },
-  {
     "name": "icloud-photos-windows",
     "description": "iCloud Photos desktop app for Windows",
     "url": "https://github.com/taylorivanoff/icloud-photos-windows",
     "homepage": "",
     "language": "NSIS",
     "stars": 5,
-    "downloads": 730,
+    "downloads": 739,
     "open_issues": 0,
     "latest_tag": "v2.0.8",
     "tags": [
@@ -75,7 +75,7 @@
     "homepage": "https://github.com/taylorivanoff/cmd-deck/releases",
     "language": "Rust",
     "stars": 3,
-    "downloads": 790,
+    "downloads": 795,
     "open_issues": 0,
     "latest_tag": "v1.0.28",
     "tags": [
@@ -101,7 +101,7 @@
     "homepage": "",
     "language": "NSIS",
     "stars": 16,
-    "downloads": 1885,
+    "downloads": 1906,
     "open_issues": 0,
     "latest_tag": "v2.0.8",
     "tags": [
@@ -127,7 +127,7 @@
     "homepage": "",
     "language": "NSIS",
     "stars": 2,
-    "downloads": 557,
+    "downloads": 563,
     "open_issues": 0,
     "latest_tag": "v2.0.7",
     "tags": [
@@ -493,7 +493,7 @@
     "homepage": "",
     "language": "NSIS",
     "stars": 1,
-    "downloads": 424,
+    "downloads": 428,
     "open_issues": 0,
     "latest_tag": "v2.0.8",
     "tags": [
@@ -555,7 +555,7 @@
     "homepage": "",
     "language": "Rust",
     "stars": 1,
-    "downloads": 318,
+    "downloads": 325,
     "open_issues": 0,
     "latest_tag": "v0.1.7",
     "tags": [
@@ -623,7 +623,7 @@
     "homepage": "https://github.com/taylorivanoff/pdf-to-txt/releases",
     "language": "JavaScript",
     "stars": 0,
-    "downloads": 245,
+    "downloads": 250,
     "open_issues": 0,
     "latest_tag": "v1.0.20",
     "tags": [
@@ -649,7 +649,7 @@
     "homepage": "",
     "language": "Rust",
     "stars": 0,
-    "downloads": 92,
+    "downloads": 95,
     "open_issues": 0,
     "latest_tag": "v0.1.7",
     "tags": [
@@ -669,7 +669,7 @@
     "homepage": null,
     "language": "NSIS",
     "stars": 0,
-    "downloads": 308,
+    "downloads": 317,
     "open_issues": 0,
     "latest_tag": "v1.0.2",
     "tags": [
@@ -714,7 +714,7 @@
     "homepage": "",
     "language": "NSIS",
     "stars": 0,
-    "downloads": 442,
+    "downloads": 449,
     "open_issues": 0,
     "latest_tag": "v2.0.7",
     "tags": [
@@ -740,7 +740,7 @@
     "homepage": "",
     "language": "NSIS",
     "stars": 2,
-    "downloads": 385,
+    "downloads": 389,
     "open_issues": 0,
     "latest_tag": "v2.0.7",
     "tags": [
@@ -766,7 +766,7 @@
     "homepage": "",
     "language": "NSIS",
     "stars": 0,
-    "downloads": 640,
+    "downloads": 647,
     "open_issues": 0,
     "latest_tag": "v2.0.7",
     "tags": [
@@ -792,7 +792,7 @@
     "homepage": "",
     "language": "NSIS",
     "stars": 1,
-    "downloads": 597,
+    "downloads": 606,
     "open_issues": 0,
     "latest_tag": "v2.0.7",
     "tags": [
@@ -818,7 +818,7 @@
     "homepage": "",
     "language": "NSIS",
     "stars": 1,
-    "downloads": 401,
+    "downloads": 406,
     "open_issues": 0,
     "latest_tag": "v2.0.7",
     "tags": [
@@ -844,7 +844,7 @@
     "homepage": "",
     "language": "NSIS",
     "stars": 2,
-    "downloads": 1242,
+    "downloads": 1261,
     "open_issues": 0,
     "latest_tag": "v2.0.8",
     "tags": [
@@ -870,7 +870,7 @@
     "homepage": "",
     "language": "Rust",
     "stars": 0,
-    "downloads": 409,
+    "downloads": 414,
     "open_issues": 0,
     "latest_tag": "v1.1.3",
     "tags": [
@@ -896,7 +896,7 @@
     "homepage": "https://github.com/taylorivanoff/font-checker/releases",
     "language": "JavaScript",
     "stars": 0,
-    "downloads": 353,
+    "downloads": 360,
     "open_issues": 0,
     "latest_tag": "v1.0.16",
     "tags": [
@@ -939,7 +939,7 @@
     "homepage": "",
     "language": "JavaScript",
     "stars": 1,
-    "downloads": 239,
+    "downloads": 248,
     "open_issues": 0,
     "latest_tag": "v1.0.25",
     "tags": [
@@ -965,7 +965,7 @@
     "homepage": null,
     "language": "NSIS",
     "stars": 0,
-    "downloads": 303,
+    "downloads": 309,
     "open_issues": 0,
     "latest_tag": "v2.0.7",
     "tags": [
@@ -991,7 +991,7 @@
     "homepage": null,
     "language": "NSIS",
     "stars": 0,
-    "downloads": 314,
+    "downloads": 318,
     "open_issues": 0,
     "latest_tag": "v2.0.7",
     "tags": [
@@ -1017,7 +1017,7 @@
     "homepage": null,
     "language": "NSIS",
     "stars": 2,
-    "downloads": 484,
+    "downloads": 499,
     "open_issues": 0,
     "latest_tag": "v2.0.7",
     "tags": [
@@ -1043,7 +1043,7 @@
     "homepage": null,
     "language": "NSIS",
     "stars": 0,
-    "downloads": 278,
+    "downloads": 284,
     "open_issues": 0,
     "latest_tag": "v2.0.7",
     "tags": [
